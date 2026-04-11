@@ -1,0 +1,12 @@
+{
+  "name": "logos_design_system",
+  "version": "1.0.0",
+  "description": "Logos Design System — TUI-style QML component library for Logos Basecamp",
+  "author": "Logos",
+  "type": "library",
+  "category": "design-system",
+  "main": "logos_design",
+  "dependencies": [],
+  "capabilities": [],
+  "themes": ["default", "solarized", "nord", "dracula", "monokai"]
+}

@@ -1,0 +1,20 @@
+module LogosDesign
+
+singleton LDSTheme 1.0 LDSTheme.qml
+
+LDSButton          1.0 LDSButton.qml
+LDSCard            1.0 LDSCard.qml
+LDSTag             1.0 LDSTag.qml
+LDSFilterButton    1.0 LDSFilterButton.qml
+LDSKeyValueRow     1.0 LDSKeyValueRow.qml
+LDSProgressBar     1.0 LDSProgressBar.qml
+LDSSectionTitle    1.0 LDSSectionTitle.qml
+LDSStatusBadge     1.0 LDSStatusBadge.qml
+LDSTextField       1.0 LDSTextField.qml
+LDSTextArea        1.0 LDSTextArea.qml
+LDSTable           1.0 LDSTable.qml
+LDSTabBar          1.0 LDSTabBar.qml
+LDSSeparator       1.0 LDSSeparator.qml
+LDSBadge           1.0 LDSBadge.qml
+LDSConsole         1.0 LDSConsole.qml
+LDSThemePicker     1.0 LDSThemePicker.qml
