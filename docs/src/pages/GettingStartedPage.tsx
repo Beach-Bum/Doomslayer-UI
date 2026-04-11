@@ -13,29 +13,10 @@ export function GettingStartedPage() {
     padding: spacing.xl,
   };
 
-  const heroSectionStyle: React.CSSProperties = {
-    display: 'flex',
-    flexDirection: 'column',
-    alignItems: 'center',
-    gap: spacing.lg,
-    textAlign: 'center',
-    paddingBottom: spacing.xl * 2,
-    borderBottom: `1px solid ${colors.border}`,
-  };
-
   const doomguyStyle: React.CSSProperties = {
-    width: 64,
-    height: 64,
+    width: 48,
+    height: 48,
     imageRendering: 'pixelated' as any,
-  };
-
-  const mainTitleStyle: React.CSSProperties = {
-    fontSize: 28,
-    fontWeight: 'bold',
-    color: colors.yellow,
-    fontFamily: typography.fontFamily,
-    margin: 0,
-    letterSpacing: 2,
   };
 
   const subtitleStyle: React.CSSProperties = {
