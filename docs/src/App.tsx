@@ -23,6 +23,7 @@ import {
   SeparatorPage,
   TablePage,
   ConsolePage,
+  BasecampPage,
 } from './pages';
 
 export default function App() {
@@ -33,6 +34,7 @@ export default function App() {
           <Route element={<Layout />}>
             <Route index element={<Navigate to="/getting-started" replace />} />
             <Route path="getting-started" element={<GettingStartedPage />} />
+            <Route path="basecamp" element={<BasecampPage />} />
             <Route path="playground" element={<PlaygroundPage />} />
             <Route path="colors" element={<ColorsPage />} />
             <Route path="typography" element={<TypographyPage />} />
