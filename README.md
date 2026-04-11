@@ -160,6 +160,10 @@ npm install
 npm run dev
 ```
 
+## See Also
+
+- [Doomslayer-Basecamp](https://github.com/Beach-Bum/Doomslayer-Basecamp) — Logos Basecamp reskinned with Doomslayer-UI
+
 ## License
 
 MIT
