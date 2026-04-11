@@ -1,5 +1,5 @@
 import React from 'react';
-import { Outlet, useLocation } from 'react-router-dom';
+import { Outlet, useLocation, Link } from 'react-router-dom';
 import { useTheme } from '../theme';
 import { DSThemePicker } from '../ds-components/DSThemePicker';
 
@@ -179,7 +179,7 @@ export function Layout() {
       <aside style={sidebarStyle}>
         <div style={sidebarHeaderStyle}>
           <img
-            src="/doomguy.png"
+            src={import.meta.env.BASE_URL + 'doomguy.png'}
             alt="Doomguy"
             style={logoStyle}
           />
@@ -197,19 +197,19 @@ export function Layout() {
                 {section.items.map((item) => {
                   const isActive = location.pathname === item.path;
                   return (
-                    <a
+                    <Link
                       key={item.path}
-                      href={item.path}
+                      to={item.path}
                       style={
                         hoveredPath === item.path && !isActive
-                          ? { ...getNavItemStyle(isActive), ...navItemHoverStyle }
-                          : getNavItemStyle(isActive)
+                          ? { ...getNavItemStyle(isActive), ...navItemHoverStyle, textDecoration: 'none' }
+                          : { ...getNavItemStyle(isActive), textDecoration: 'none' }
                       }
                       onMouseEnter={() => setHoveredPath(item.path)}
                       onMouseLeave={() => setHoveredPath(null)}
                     >
                       {item.label}
-                    </a>
+                    </Link>
                   );
                 })}
               </div>

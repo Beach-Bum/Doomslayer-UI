@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useTheme } from '../theme';
 import { CodeBlock } from '../components/CodeBlock';
 
@@ -144,21 +145,55 @@ function App() {
 
   return (
     <div style={containerStyle}>
-      {/* Hero Section */}
-      <div style={heroSectionStyle}>
-        <img
-          src="/doomguy.png"
-          alt="Doomguy"
-          style={doomguyStyle}
-        />
-        <h1 style={mainTitleStyle}>Welcome to Doomslayer UI</h1>
-        <p style={subtitleStyle}>
-          A retro terminal-aesthetic design system for the Logos Agora marketplace.
-        </p>
-        <p style={descriptionStyle}>
-          Built for QML/Qt Quick applications in the Logos Basecamp ecosystem.
-          Features 7 hand-crafted themes, 15+ components, and a fully typed React API.
-        </p>
+      {/* ASCII Banner */}
+      <div style={{
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        gap: spacing.lg,
+        paddingBottom: spacing.xl * 2,
+        borderBottom: `1px solid ${colors.border}`,
+      }}>
+        <pre style={{
+          fontFamily: typography.fontFamily,
+          fontSize: 5.5,
+          lineHeight: 1.1,
+          color: colors.yellow,
+          margin: 0,
+          whiteSpace: 'pre',
+          overflow: 'hidden',
+          letterSpacing: 0.5,
+          textAlign: 'center',
+        }}>{`++------------------------------------------------------------------------------------------------------------------------++
+++------------------------------------------------------------------------------------------------------------------------++
+||                                                                                                                        ||
+||        :::::::::   ::::::::   ::::::::    :::   :::    ::::::::  :::            :::   :::   ::: :::::::::: :::::::::   ||
+||       :+:    :+: :+:    :+: :+:    :+:  :+:+: :+:+:  :+:    :+: :+:          :+: :+: :+:   :+: :+:        :+:    :+:   ||
+||      +:+    +:+ +:+    +:+ +:+    +:+ +:+ +:+:+ +:+ +:+        +:+         +:+   +:+ +:+ +:+  +:+        +:+    +:+    ||
+||     +#+    +:+ +#+    +:+ +#+    +:+ +#+  +:+  +#+ +#++:++#++ +#+        +#++:++#++: +#++:   +#++:++#   +#++:++#:      ||
+||    +#+    +#+ +#+    +#+ +#+    +#+ +#+       +#+        +#+ +#+        +#+     +#+  +#+    +#+        +#+    +#+      ||
+||   #+#    #+# #+#    #+# #+#    #+# #+#       #+# #+#    #+# #+#        #+#     #+#  #+#    #+#        #+#    #+#       ||
+||  #########   ########   ########  ###       ###  ########  ########## ###     ###  ###    ########## ###    ###        ||
+||                                                                                                                        ||
+||                                                                                                                        ||
+++------------------------------------------------------------------------------------------------------------------------++
+++------------------------------------------------------------------------------------------------------------------------++`}</pre>
+        <div style={{ display: 'flex', alignItems: 'center', gap: spacing.lg }}>
+          <img
+            src={import.meta.env.BASE_URL + 'doomguy.png'}
+            alt="Doomguy"
+            style={doomguyStyle}
+          />
+          <div>
+            <p style={subtitleStyle}>
+              A retro terminal-aesthetic design system for the Logos Agora marketplace.
+            </p>
+            <p style={{ ...descriptionStyle, marginTop: 4 }}>
+              Built for QML/Qt Quick applications in the Logos Basecamp ecosystem.
+              7 themes. 17 components. One singleton.
+            </p>
+          </div>
+        </div>
       </div>
 
       {/* Quick Start Section */}
@@ -216,21 +251,21 @@ function App() {
       <div style={sectionStyle}>
         <h2 style={sectionTitleStyle}>Explore</h2>
         <div style={linksContainerStyle}>
-          <a href="/?page=colors" style={linkButtonStyle}>
+          <Link to="/colors" style={linkButtonStyle}>
             [Colors]
-          </a>
-          <a href="/?page=typography" style={linkButtonStyle}>
+          </Link>
+          <Link to="/typography" style={linkButtonStyle}>
             [Typography]
-          </a>
-          <a href="/?page=spacing" style={linkButtonStyle}>
+          </Link>
+          <Link to="/spacing" style={linkButtonStyle}>
             [Spacing]
-          </a>
-          <a href="/?page=theming" style={linkButtonStyle}>
+          </Link>
+          <Link to="/theming" style={linkButtonStyle}>
             [Theming]
-          </a>
-          <a href="/?page=playground" style={linkButtonStyle}>
+          </Link>
+          <Link to="/playground" style={linkButtonStyle}>
             [Playground]
-          </a>
+          </Link>
         </div>
       </div>
     </div>
