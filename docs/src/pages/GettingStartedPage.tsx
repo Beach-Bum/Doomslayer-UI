@@ -167,7 +167,7 @@ function App() {
           />
           <div>
             <p style={subtitleStyle}>
-              A retro terminal-aesthetic design system for the Logos Agora marketplace.
+              A terminal-aesthetic design system for those who don't like shiny things.
             </p>
             <p style={{ ...descriptionStyle, marginTop: 4 }}>
               Built for QML/Qt Quick applications in the Logos Basecamp ecosystem.

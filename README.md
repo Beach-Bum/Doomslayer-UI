@@ -1,9 +1,11 @@
 # Doomslayer-UI
 
-TUI-style QML design system for [Logos Basecamp](https://github.com/logos-co/logos-basecamp) modules.
+A terminal-aesthetic design system for those who don't like shiny things.
 
 Monospace. ANSI colors. Box-drawing borders. Zero rounded corners.
 7 terminal themes. 17 components. One singleton.
+
+**[Live Documentation](https://beach-bum.github.io/Doomslayer-UI/)** — interactive component explorer, theme playground, and API reference.
 
 ## Quick Start
 
@@ -141,8 +143,21 @@ src/
 preview/
   DesignSystemPreview.qml # Component showcase
   BasecampPreview.qml     # Basecamp skin mock
+docs/                      # Interactive docs site (React + Vite)
 CMakeLists.txt
 metadata.json
+```
+
+## Documentation Site
+
+The [live docs](https://beach-bum.github.io/Doomslayer-UI/) are built with React + Vite + TypeScript and auto-deploy to GitHub Pages on every push to `main`.
+
+To run locally:
+
+```bash
+cd docs
+npm install
+npm run dev
 ```
 
 ## License
