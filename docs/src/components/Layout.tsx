@@ -8,6 +8,7 @@ const NAV_SECTIONS = [
     label: 'OVERVIEW',
     items: [
       { label: 'Getting Started', path: '/getting-started' },
+      { label: 'Basecamp', path: '/basecamp' },
       { label: 'Playground', path: '/playground' },
     ],
   },

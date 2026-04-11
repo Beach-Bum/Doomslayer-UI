@@ -19,3 +19,4 @@ export { TypographyPage } from './TypographyPage';
 export { SpacingPage } from './SpacingPage';
 export { ThemingPage } from './ThemingPage';
 export { PlaygroundPage } from './PlaygroundPage';
+export { BasecampPage } from './BasecampPage';

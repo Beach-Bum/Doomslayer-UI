@@ -160,6 +160,19 @@ npm install
 npm run dev
 ```
 
+## Basecamp in Action
+
+Logos Basecamp running the Doomslayer-UI skin — the design system in production.
+
+| | |
+|:---:|:---:|
+| ![Dashboard](https://raw.githubusercontent.com/Beach-Bum/Doomslayer-Basecamp/main/screenshots/basecamp-dashboard.png) | ![Modules](https://raw.githubusercontent.com/Beach-Bum/Doomslayer-Basecamp/main/screenshots/basecamp-modules.png) |
+| **Dashboard** — node health & system stats | **Modules** — plugin management |
+| ![Settings](https://raw.githubusercontent.com/Beach-Bum/Doomslayer-Basecamp/main/screenshots/basecamp-settings.png) | ![Counter](https://raw.githubusercontent.com/Beach-Bum/Doomslayer-Basecamp/main/screenshots/basecamp-counter.png) |
+| **Settings** — theme picker & network config | **Counter Plugin** — QML module example |
+| ![Solarized](https://raw.githubusercontent.com/Beach-Bum/Doomslayer-Basecamp/main/screenshots/basecamp-modules-solarized.png) | |
+| **Modules (Solarized)** — runtime theme switching | |
+
 ## See Also
 
 - [Doomslayer-Basecamp](https://github.com/Beach-Bum/Doomslayer-Basecamp) — Logos Basecamp reskinned with Doomslayer-UI
