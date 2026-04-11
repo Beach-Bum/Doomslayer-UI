@@ -5,5 +5,5 @@ Rectangle {
 
     implicitWidth:  orientation === Qt.Horizontal ? parent.width : 1
     implicitHeight: orientation === Qt.Horizontal ? 1 : parent.height
-    color: LDSTheme.border
+    color: DSTheme.border
 }

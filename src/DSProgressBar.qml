@@ -6,13 +6,13 @@ RowLayout {
     property string prefixText: ""
     property string suffixText: ""
 
-    spacing: LDSTheme.spacingSm + 2
+    spacing: DSTheme.spacingSm + 2
 
     Text {
         text: prefixText
-        color: LDSTheme.dimFg
-        font.family: LDSTheme.fontFamily
-        font.pixelSize: LDSTheme.fontSizeDefault
+        color: DSTheme.dimFg
+        font.family: DSTheme.fontFamily
+        font.pixelSize: DSTheme.fontSizeDefault
         visible: prefixText !== ""
     }
 
@@ -22,27 +22,27 @@ RowLayout {
             var empty  = 20 - filled
             return "\u2588".repeat(filled) + "\u2591".repeat(empty)
         }
-        color: value > 0.9 ? LDSTheme.cyan : value > 0.75 ? LDSTheme.yellow : LDSTheme.red
-        font.family: LDSTheme.fontFamily
-        font.pixelSize: LDSTheme.fontSizeSmall
+        color: value > 0.9 ? DSTheme.cyan : value > 0.75 ? DSTheme.yellow : DSTheme.red
+        font.family: DSTheme.fontFamily
+        font.pixelSize: DSTheme.fontSizeSmall
         Layout.fillWidth: true
     }
 
     Text {
         text: (value * 100).toFixed(1) + "%"
-        font.family: LDSTheme.fontFamily
-        font.pixelSize: LDSTheme.fontSizeDefault
+        font.family: DSTheme.fontFamily
+        font.pixelSize: DSTheme.fontSizeDefault
         font.bold: true
-        color: value > 0.9 ? LDSTheme.cyan : value > 0.75 ? LDSTheme.yellow : LDSTheme.red
+        color: value > 0.9 ? DSTheme.cyan : value > 0.75 ? DSTheme.yellow : DSTheme.red
         Layout.minimumWidth: 42
         horizontalAlignment: Text.AlignRight
     }
 
     Text {
         text: suffixText
-        font.family: LDSTheme.fontFamily
-        font.pixelSize: LDSTheme.fontSizeDefault
-        color: LDSTheme.blue
+        font.family: DSTheme.fontFamily
+        font.pixelSize: DSTheme.fontSizeDefault
+        color: DSTheme.blue
         visible: suffixText !== ""
     }
 }

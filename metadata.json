@@ -1,11 +1,11 @@
 {
-  "name": "logos_design_system",
+  "name": "doomslayer_ui",
   "version": "1.0.0",
-  "description": "Logos Design System — TUI-style QML component library for Logos Basecamp",
+  "description": "Doomslayer UI — TUI-style QML component library for Logos Basecamp",
   "author": "Logos",
   "type": "library",
   "category": "design-system",
-  "main": "logos_design",
+  "main": "doomslayer_ui",
   "dependencies": [],
   "capabilities": [],
   "themes": ["default", "solarized", "nord", "dracula", "monokai"]

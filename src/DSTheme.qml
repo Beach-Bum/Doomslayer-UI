@@ -1,9 +1,9 @@
 pragma Singleton
 import QtQuick 2.15
 
-// LDSTheme.qml — Logos Design System theme singleton
+// DSTheme.qml — Doomslayer UI theme singleton
 // 5 themes · typography · spacing · metrics
-// Usage: LDSTheme.bg, LDSTheme.fontFamily, LDSTheme.setTheme("nord")
+// Usage: DSTheme.bg, DSTheme.fontFamily, DSTheme.setTheme("nord")
 QtObject {
     id: root
 

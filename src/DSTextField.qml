@@ -8,19 +8,19 @@ Rectangle {
 
     signal accepted()
 
-    implicitHeight: LDSTheme.inputHeight
-    color: LDSTheme.bg
-    border.color: input.activeFocus ? LDSTheme.blue : LDSTheme.border
+    implicitHeight: DSTheme.inputHeight
+    color: DSTheme.bg
+    border.color: input.activeFocus ? DSTheme.blue : DSTheme.border
     border.width: 1
     radius: 0
 
     TextInput {
         id: input
         anchors.fill: parent
-        anchors.margins: LDSTheme.spacingSm
-        color: LDSTheme.fg
-        font.family: LDSTheme.fontFamily
-        font.pixelSize: LDSTheme.fontSizeMedium
+        anchors.margins: DSTheme.spacingSm
+        color: DSTheme.fg
+        font.family: DSTheme.fontFamily
+        font.pixelSize: DSTheme.fontSizeMedium
         readOnly: root.readOnly
         clip: true
         onAccepted: root.accepted()
@@ -28,9 +28,9 @@ Rectangle {
         Text {
             anchors.fill: parent
             text: root.placeholderText
-            color: LDSTheme.dimFg
-            font.family: LDSTheme.fontFamily
-            font.pixelSize: LDSTheme.fontSizeMedium
+            color: DSTheme.dimFg
+            font.family: DSTheme.fontFamily
+            font.pixelSize: DSTheme.fontSizeMedium
             visible: !input.text && !input.activeFocus
         }
     }

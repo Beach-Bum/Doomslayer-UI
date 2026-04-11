@@ -5,17 +5,17 @@ Rectangle {
     property string text:    ""
     property string variant: "info"
 
-    implicitWidth:  row.implicitWidth + LDSTheme.spacingXl
-    implicitHeight: LDSTheme.rowHeight
+    implicitWidth:  row.implicitWidth + DSTheme.spacingXl
+    implicitHeight: DSTheme.rowHeight
     radius: 0
     color: "transparent"
 
     border.color: {
         switch (variant) {
-        case "success": return LDSTheme.cyan
-        case "warning": return LDSTheme.yellow
-        case "error":   return LDSTheme.red
-        default:        return LDSTheme.blue
+        case "success": return DSTheme.cyan
+        case "warning": return DSTheme.yellow
+        case "error":   return DSTheme.red
+        default:        return DSTheme.blue
         }
     }
     border.width: 1
@@ -23,7 +23,7 @@ Rectangle {
     Row {
         id: row
         anchors.centerIn: parent
-        spacing: LDSTheme.spacingSm + 2
+        spacing: DSTheme.spacingSm + 2
 
         Text {
             text: {
@@ -34,15 +34,15 @@ Rectangle {
                 default:        return "\u00B7"
                 }
             }
-            font.family: LDSTheme.fontFamily
-            font.pixelSize: LDSTheme.fontSizeMedium
+            font.family: DSTheme.fontFamily
+            font.pixelSize: DSTheme.fontSizeMedium
             font.bold: true
             color: {
                 switch (parent.parent.variant) {
-                case "success": return LDSTheme.cyan
-                case "warning": return LDSTheme.yellow
-                case "error":   return LDSTheme.red
-                default:        return LDSTheme.blue
+                case "success": return DSTheme.cyan
+                case "warning": return DSTheme.yellow
+                case "error":   return DSTheme.red
+                default:        return DSTheme.blue
                 }
             }
             anchors.verticalCenter: parent.verticalCenter
@@ -50,9 +50,9 @@ Rectangle {
 
         Text {
             text: row.parent.text
-            font.family: LDSTheme.fontFamily
-            font.pixelSize: LDSTheme.fontSizeDefault
-            color: LDSTheme.fg
+            font.family: DSTheme.fontFamily
+            font.pixelSize: DSTheme.fontSizeDefault
+            color: DSTheme.fg
             anchors.verticalCenter: parent.verticalCenter
         }
     }

@@ -8,12 +8,12 @@ Monospace. ANSI colors. Box-drawing borders. Zero rounded corners.
 ## Quick Start
 
 ```qml
-import LogosDesign 1.0
+import DoomslayerUI 1.0
 
 Rectangle {
-    color: LDSTheme.bg
+    color: DSTheme.bg
 
-    LDSButton {
+    DSButton {
         text: "Primary"
         primary: true
         onClicked: console.log("clicked")
@@ -24,7 +24,7 @@ Rectangle {
 Switch themes at runtime:
 
 ```qml
-LDSTheme.setTheme("dracula")
+DSTheme.setTheme("dracula")
 ```
 
 ## Preview
@@ -58,37 +58,37 @@ qml preview/BasecampPreview.qml
 ### Layout & Structure
 | Component | Description |
 |-----------|-------------|
-| `LDSSectionTitle` | Box-drawing heading (`├─ Title ─`) |
-| `LDSCard` | Bordered container |
-| `LDSSeparator` | Horizontal/vertical rule |
-| `LDSTabBar` | Horizontal tab selector |
-| `LDSTable` | Column headers + alternating rows + hover |
+| `DSSectionTitle` | Box-drawing heading (`├─ Title ─`) |
+| `DSCard` | Bordered container |
+| `DSSeparator` | Horizontal/vertical rule |
+| `DSTabBar` | Horizontal tab selector |
+| `DSTable` | Column headers + alternating rows + hover |
 
 ### Controls
 | Component | Description |
 |-----------|-------------|
-| `LDSButton` | TUI button with `[brackets]` — primary, danger, disabled states |
-| `LDSFilterButton` | Toggle filter with active highlight |
-| `LDSTextField` | Single-line monospace input |
-| `LDSTextArea` | Multiline monospace input |
+| `DSButton` | TUI button with `[brackets]` — primary, danger, disabled states |
+| `DSFilterButton` | Toggle filter with active highlight |
+| `DSTextField` | Single-line monospace input |
+| `DSTextArea` | Multiline monospace input |
 
 ### Data Display
 | Component | Description |
 |-----------|-------------|
-| `LDSTag` | Inline tag/chip with custom color |
-| `LDSBadge` | Numeric counter (default/success/warning/error) |
-| `LDSStatusBadge` | Status line with icon (info/success/warning/error) |
-| `LDSProgressBar` | Block-character bar (`████░░░░`) |
-| `LDSKeyValueRow` | Label: value with optional copy button |
-| `LDSConsole` | Terminal log output |
+| `DSTag` | Inline tag/chip with custom color |
+| `DSBadge` | Numeric counter (default/success/warning/error) |
+| `DSStatusBadge` | Status line with icon (info/success/warning/error) |
+| `DSProgressBar` | Block-character bar (`████░░░░`) |
+| `DSKeyValueRow` | Label: value with optional copy button |
+| `DSConsole` | Terminal log output |
 
 ### Meta
 | Component | Description |
 |-----------|-------------|
-| `LDSThemePicker` | Reusable theme selector widget |
-| `LDSTheme` | Singleton — colors, typography, spacing, metrics |
+| `DSThemePicker` | Reusable theme selector widget |
+| `DSTheme` | Singleton — colors, typography, spacing, metrics |
 
-## LDSTheme API
+## DSTheme API
 
 ### Colors
 `bg` `fg` `red` `green` `yellow` `blue` `magenta` `cyan` `white` `dimFg` `statusBg` `activeBg` `border` `altBg`
@@ -108,23 +108,23 @@ qml preview/BasecampPreview.qml
 ## Use in a Logos Basecamp Module
 
 1. Copy `src/` into your module (or link as a CMake dependency)
-2. Import: `import LogosDesign 1.0` (compiled) or `import "path/to/src"` (standalone)
-3. Use `LDSTheme.*` for all colors/fonts, `LDS*` components for UI
+2. Import: `import DoomslayerUI 1.0` (compiled) or `import "path/to/src"` (standalone)
+3. Use `DSTheme.*` for all colors/fonts, `DS*` components for UI
 
 ## Build (CMake)
 
 ```cmake
-add_subdirectory(path/to/logos-design-system)
-target_link_libraries(your_module PRIVATE logos_design)
+add_subdirectory(path/to/doomslayer-ui)
+target_link_libraries(your_module PRIVATE doomslayer_ui)
 ```
 
 ## Structure
 
 ```
 src/
-  LDSTheme.qml          # Singleton: 7 themes + tokens
-  LDSButton.qml          # 16 component files
-  LDSCard.qml
+  DSTheme.qml          # Singleton: 7 themes + tokens
+  DSButton.qml          # 16 component files
+  DSCard.qml
   ...
   qmldir                 # Module declaration
 preview/

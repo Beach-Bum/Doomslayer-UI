@@ -7,7 +7,7 @@ Rectangle {
 
     function appendLine(message, color) {
         if (!model) return
-        model.append({ msg: message, clr: color || LDSTheme.dimFg })
+        model.append({ msg: message, clr: color || DSTheme.dimFg })
         logView.positionViewAtEnd()
     }
 
@@ -15,15 +15,15 @@ Rectangle {
         if (model) model.clear()
     }
 
-    color: LDSTheme.bg
-    border.color: LDSTheme.border
+    color: DSTheme.bg
+    border.color: DSTheme.border
     border.width: 1
     radius: 0
 
     ListView {
         id: logView
         anchors.fill: parent
-        anchors.margins: LDSTheme.spacingSm + 2
+        anchors.margins: DSTheme.spacingSm + 2
         spacing: 0
         clip: true
         ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
@@ -32,8 +32,8 @@ Rectangle {
             width: logView.width
             text: model.msg
             color: model.clr
-            font.family: LDSTheme.fontFamily
-            font.pixelSize: LDSTheme.fontSizeDefault
+            font.family: DSTheme.fontFamily
+            font.pixelSize: DSTheme.fontSizeDefault
             lineHeight: 1.6
             wrapMode: Text.WrapAnywhere
         }

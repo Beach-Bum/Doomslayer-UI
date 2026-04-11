@@ -9,7 +9,7 @@ Window {
     width: 1200; height: 780
     visible: true
     title: "Logos Basecamp — Doomslayer-UI Skin Preview"
-    color: LDSTheme.bg
+    color: DSTheme.bg
 
     property int currentView: 0   // 0=apps, 1=dashboard, 2=modules, 3=settings
 
@@ -23,13 +23,13 @@ Window {
         Rectangle {
             Layout.preferredWidth: 56
             Layout.fillHeight: true
-            color: LDSTheme.statusBg
+            color: DSTheme.statusBg
 
             ColumnLayout {
                 anchors.fill: parent
                 anchors.topMargin: 38  // macOS title bar
-                anchors.bottomMargin: LDSTheme.spacingLg
-                spacing: LDSTheme.spacingLg
+                anchors.bottomMargin: DSTheme.spacingLg
+                spacing: DSTheme.spacingLg
 
                 // Logo
                 Item {
@@ -38,19 +38,19 @@ Window {
                     Text {
                         anchors.centerIn: parent
                         text: "⟡"
-                        color: LDSTheme.yellow
-                        font.family: LDSTheme.fontFamily
+                        color: DSTheme.yellow
+                        font.family: DSTheme.fontFamily
                         font.pixelSize: 20
                     }
                 }
 
                 // Separator
-                Rectangle { Layout.fillWidth: true; height: 1; color: LDSTheme.border; Layout.leftMargin: 8; Layout.rightMargin: 8 }
+                Rectangle { Layout.fillWidth: true; height: 1; color: DSTheme.border; Layout.leftMargin: 8; Layout.rightMargin: 8 }
 
                 // Workspace icons
                 Column {
                     Layout.fillWidth: true
-                    spacing: LDSTheme.spacingSm
+                    spacing: DSTheme.spacingSm
 
                     Repeater {
                         model: [
@@ -58,14 +58,14 @@ Window {
                         ]
                         delegate: Rectangle {
                             width: 56; height: 46
-                            color: win.currentView === modelData.idx ? LDSTheme.activeBg : wsMa.containsMouse ? LDSTheme.activeBg : "transparent"
+                            color: win.currentView === modelData.idx ? DSTheme.activeBg : wsMa.containsMouse ? DSTheme.activeBg : "transparent"
                             radius: 0
 
                             Text {
                                 anchors.centerIn: parent
                                 text: modelData.icon
-                                color: win.currentView === modelData.idx ? LDSTheme.yellow : LDSTheme.dimFg
-                                font.family: LDSTheme.fontFamily
+                                color: win.currentView === modelData.idx ? DSTheme.yellow : DSTheme.dimFg
+                                font.family: DSTheme.fontFamily
                                 font.pixelSize: 18
                             }
 
@@ -78,7 +78,7 @@ Window {
                 }
 
                 // Separator
-                Rectangle { Layout.fillWidth: true; height: 1; color: LDSTheme.border; Layout.leftMargin: 8; Layout.rightMargin: 8 }
+                Rectangle { Layout.fillWidth: true; height: 1; color: DSTheme.border; Layout.leftMargin: 8; Layout.rightMargin: 8 }
 
                 // Loaded modules
                 Column {
@@ -94,7 +94,7 @@ Window {
                         ]
                         delegate: Rectangle {
                             width: 56; height: 38
-                            color: appMa.containsMouse ? LDSTheme.activeBg : "transparent"
+                            color: appMa.containsMouse ? DSTheme.activeBg : "transparent"
                             radius: 0
 
                             Rectangle {
@@ -102,16 +102,16 @@ Window {
                                 width: 36; height: 36
                                 radius: 0
                                 color: "transparent"
-                                border.color: modelData.loaded ? LDSTheme.border : LDSTheme.dimFg
+                                border.color: modelData.loaded ? DSTheme.border : DSTheme.dimFg
                                 border.width: 1
                                 opacity: modelData.loaded ? 1.0 : 0.4
 
                                 Text {
                                     anchors.centerIn: parent
                                     text: modelData.name.substring(0, 2)
-                                    color: modelData.loaded ? LDSTheme.fg : LDSTheme.dimFg
-                                    font.family: LDSTheme.fontFamily
-                                    font.pixelSize: LDSTheme.fontSizeMedium
+                                    color: modelData.loaded ? DSTheme.fg : DSTheme.dimFg
+                                    font.family: DSTheme.fontFamily
+                                    font.pixelSize: DSTheme.fontSizeMedium
                                     font.bold: true
                                 }
                             }
@@ -127,12 +127,12 @@ Window {
                 Item { Layout.fillHeight: true }
 
                 // Separator
-                Rectangle { Layout.fillWidth: true; height: 1; color: LDSTheme.border; Layout.leftMargin: 8; Layout.rightMargin: 8 }
+                Rectangle { Layout.fillWidth: true; height: 1; color: DSTheme.border; Layout.leftMargin: 8; Layout.rightMargin: 8 }
 
                 // Bottom view buttons (Dashboard, Modules, Settings)
                 Column {
                     Layout.alignment: Qt.AlignHCenter
-                    spacing: LDSTheme.spacingMd
+                    spacing: DSTheme.spacingMd
 
                     Repeater {
                         model: [
@@ -143,15 +143,15 @@ Window {
                         delegate: Rectangle {
                             width: 38; height: 38
                             radius: 0
-                            color: win.currentView === modelData.idx ? LDSTheme.activeBg : viewMa.containsMouse ? LDSTheme.statusBg : "transparent"
-                            border.color: viewMa.containsMouse || win.currentView === modelData.idx ? LDSTheme.border : "transparent"
+                            color: win.currentView === modelData.idx ? DSTheme.activeBg : viewMa.containsMouse ? DSTheme.statusBg : "transparent"
+                            border.color: viewMa.containsMouse || win.currentView === modelData.idx ? DSTheme.border : "transparent"
                             border.width: 1
 
                             Text {
                                 anchors.centerIn: parent
                                 text: modelData.icon
-                                color: win.currentView === modelData.idx ? LDSTheme.yellow : LDSTheme.dimFg
-                                font.family: LDSTheme.fontFamily
+                                color: win.currentView === modelData.idx ? DSTheme.yellow : DSTheme.dimFg
+                                font.family: DSTheme.fontFamily
                                 font.pixelSize: 16
                             }
 
@@ -166,7 +166,7 @@ Window {
         }
 
         // Vertical border
-        Rectangle { Layout.fillHeight: true; width: 1; color: LDSTheme.border }
+        Rectangle { Layout.fillHeight: true; width: 1; color: DSTheme.border }
 
         // ══════════════════════════════════════════════════════════
         // MAIN CONTENT AREA
@@ -180,41 +180,41 @@ Window {
             Rectangle {
                 Layout.fillWidth: true
                 height: 22
-                color: LDSTheme.statusBg
+                color: DSTheme.statusBg
 
                 RowLayout {
                     anchors.fill: parent
-                    anchors.leftMargin: LDSTheme.spacingMd
-                    anchors.rightMargin: LDSTheme.spacingMd
+                    anchors.leftMargin: DSTheme.spacingMd
+                    anchors.rightMargin: DSTheme.spacingMd
 
                     Text {
                         text: "⟡ Logos Basecamp"
-                        color: LDSTheme.yellow
-                        font.family: LDSTheme.fontFamily
-                        font.pixelSize: LDSTheme.fontSizeMedium
+                        color: DSTheme.yellow
+                        font.family: DSTheme.fontFamily
+                        font.pixelSize: DSTheme.fontSizeMedium
                         font.bold: true
                     }
-                    Text { text: " │ "; color: LDSTheme.border; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeMedium }
-                    Text { text: "v0.1.0-dev"; color: LDSTheme.dimFg; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeMedium }
+                    Text { text: " │ "; color: DSTheme.border; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeMedium }
+                    Text { text: "v0.1.0-dev"; color: DSTheme.dimFg; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeMedium }
 
                     Item { Layout.fillWidth: true }
 
                     // Theme switcher in title bar
                     Repeater {
-                        model: LDSTheme.themeNames
+                        model: DSTheme.themeNames
                         delegate: Text {
                             text: modelData
-                            color: LDSTheme.currentTheme === modelData ? LDSTheme.yellow : thMa.containsMouse ? LDSTheme.fg : LDSTheme.dimFg
-                            font.family: LDSTheme.fontFamily
-                            font.pixelSize: LDSTheme.fontSizeSmall
-                            font.bold: LDSTheme.currentTheme === modelData
-                            MouseArea { id: thMa; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: LDSTheme.setTheme(modelData) }
+                            color: DSTheme.currentTheme === modelData ? DSTheme.yellow : thMa.containsMouse ? DSTheme.fg : DSTheme.dimFg
+                            font.family: DSTheme.fontFamily
+                            font.pixelSize: DSTheme.fontSizeSmall
+                            font.bold: DSTheme.currentTheme === modelData
+                            MouseArea { id: thMa; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: DSTheme.setTheme(modelData) }
                         }
                     }
                 }
             }
 
-            Rectangle { Layout.fillWidth: true; height: 1; color: LDSTheme.border }
+            Rectangle { Layout.fillWidth: true; height: 1; color: DSTheme.border }
 
             // Content stack
             StackLayout {
@@ -224,16 +224,16 @@ Window {
 
                 // ── 0: Apps View ──────────────────────────────────
                 Rectangle {
-                    color: LDSTheme.bg
+                    color: DSTheme.bg
 
                     ColumnLayout {
                         anchors.fill: parent
-                        anchors.margins: LDSTheme.spacingXl
-                        spacing: LDSTheme.spacingMd
+                        anchors.margins: DSTheme.spacingXl
+                        spacing: DSTheme.spacingMd
 
-                        LDSSectionTitle { text: "Active Modules" }
+                        DSSectionTitle { text: "Active Modules" }
 
-                        LDSStatusBadge { text: "2 modules loaded · Logos Messaging live"; variant: "success"; Layout.fillWidth: true }
+                        DSStatusBadge { text: "2 modules loaded · Logos Messaging live"; variant: "success"; Layout.fillWidth: true }
 
                         // Module cards
                         Repeater {
@@ -243,9 +243,9 @@ Window {
                             ]
                             delegate: Rectangle {
                                 Layout.fillWidth: true
-                                height: modCol.implicitHeight + LDSTheme.spacingXl
-                                color: modCardMa.containsMouse ? LDSTheme.statusBg : LDSTheme.bg
-                                border.color: LDSTheme.border
+                                height: modCol.implicitHeight + DSTheme.spacingXl
+                                color: modCardMa.containsMouse ? DSTheme.statusBg : DSTheme.bg
+                                border.color: DSTheme.border
                                 border.width: 1
 
                                 MouseArea { id: modCardMa; anchors.fill: parent; hoverEnabled: true }
@@ -253,16 +253,16 @@ Window {
                                 ColumnLayout {
                                     id: modCol
                                     anchors.fill: parent
-                                    anchors.margins: LDSTheme.spacingLg
-                                    spacing: LDSTheme.spacingSm
+                                    anchors.margins: DSTheme.spacingLg
+                                    spacing: DSTheme.spacingSm
 
                                     RowLayout {
-                                        Text { text: modelData.name; color: LDSTheme.yellow; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeLarge; font.bold: true }
+                                        Text { text: modelData.name; color: DSTheme.yellow; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeLarge; font.bold: true }
                                         Item { Layout.fillWidth: true }
-                                        LDSTag { text: modelData.status; tagColor: LDSTheme.cyan }
+                                        DSTag { text: modelData.status; tagColor: DSTheme.cyan }
                                     }
-                                    Text { text: modelData.desc; color: LDSTheme.dimFg; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
-                                    Text { text: modelData.services; color: LDSTheme.blue; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
+                                    Text { text: modelData.desc; color: DSTheme.dimFg; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
+                                    Text { text: modelData.services; color: DSTheme.blue; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
                                 }
                             }
                         }
@@ -273,42 +273,42 @@ Window {
 
                 // ── 1: Dashboard View ─────────────────────────────
                 Rectangle {
-                    color: LDSTheme.bg
+                    color: DSTheme.bg
 
                     ColumnLayout {
                         anchors.fill: parent
-                        anchors.margins: LDSTheme.spacingXl
-                        spacing: LDSTheme.spacingLg
+                        anchors.margins: DSTheme.spacingXl
+                        spacing: DSTheme.spacingLg
 
-                        LDSSectionTitle { text: "Dashboard" }
-                        Text { text: "System overview and node status"; color: LDSTheme.dimFg; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
+                        DSSectionTitle { text: "Dashboard" }
+                        Text { text: "System overview and node status"; color: DSTheme.dimFg; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
 
                         // Stats row
                         RowLayout {
-                            spacing: LDSTheme.spacingXl
+                            spacing: DSTheme.spacingXl
                             Repeater {
                                 model: [
-                                    { lbl: "Modules Loaded", val: "2", clr: LDSTheme.blue },
-                                    { lbl: "Logos Messaging", val: "live", clr: LDSTheme.cyan },
-                                    { lbl: "Blockchain", val: "testnet", clr: LDSTheme.yellow },
-                                    { lbl: "Storage", val: "mock", clr: LDSTheme.yellow },
-                                    { lbl: "Uptime", val: "4h 23m", clr: LDSTheme.dimFg },
+                                    { lbl: "Modules Loaded", val: "2", clr: DSTheme.blue },
+                                    { lbl: "Logos Messaging", val: "live", clr: DSTheme.cyan },
+                                    { lbl: "Blockchain", val: "testnet", clr: DSTheme.yellow },
+                                    { lbl: "Storage", val: "mock", clr: DSTheme.yellow },
+                                    { lbl: "Uptime", val: "4h 23m", clr: DSTheme.dimFg },
                                 ]
                                 delegate: Column {
-                                    spacing: LDSTheme.spacingXs
-                                    Text { text: modelData.val; color: modelData.clr; font.family: LDSTheme.fontFamily; font.pixelSize: 18; font.bold: true }
-                                    Text { text: modelData.lbl; color: LDSTheme.dimFg; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeSmall }
+                                    spacing: DSTheme.spacingXs
+                                    Text { text: modelData.val; color: modelData.clr; font.family: DSTheme.fontFamily; font.pixelSize: 18; font.bold: true }
+                                    Text { text: modelData.lbl; color: DSTheme.dimFg; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeSmall }
                                 }
                             }
                         }
 
-                        LDSSeparator { Layout.fillWidth: true }
+                        DSSeparator { Layout.fillWidth: true }
 
-                        LDSSectionTitle { text: "Node Health"; small: true }
+                        DSSectionTitle { text: "Node Health"; small: true }
 
-                        LDSProgressBar { value: 0.92; prefixText: "cpu:"; Layout.fillWidth: true }
-                        LDSProgressBar { value: 0.67; prefixText: "mem:"; Layout.fillWidth: true }
-                        LDSProgressBar { value: 0.34; prefixText: "net:"; Layout.fillWidth: true }
+                        DSProgressBar { value: 0.92; prefixText: "cpu:"; Layout.fillWidth: true }
+                        DSProgressBar { value: 0.67; prefixText: "mem:"; Layout.fillWidth: true }
+                        DSProgressBar { value: 0.34; prefixText: "net:"; Layout.fillWidth: true }
 
                         Item { Layout.fillHeight: true }
                     }
@@ -316,24 +316,24 @@ Window {
 
                 // ── 2: Modules View ───────────────────────────────
                 Rectangle {
-                    color: LDSTheme.bg
+                    color: DSTheme.bg
 
                     ColumnLayout {
                         anchors.fill: parent
-                        anchors.margins: LDSTheme.spacingXl
-                        spacing: LDSTheme.spacingMd
+                        anchors.margins: DSTheme.spacingXl
+                        spacing: DSTheme.spacingMd
 
                         RowLayout {
-                            LDSSectionTitle { text: "Modules"; Layout.fillWidth: true }
-                            LDSButton { text: "Install LGX Package"; primary: true }
+                            DSSectionTitle { text: "Modules"; Layout.fillWidth: true }
+                            DSButton { text: "Install LGX Package"; primary: true }
                         }
 
-                        LDSTabBar {
+                        DSTabBar {
                             model: ["UI Modules", "Core Modules"]
                             Layout.fillWidth: true
                         }
 
-                        LDSSeparator { Layout.fillWidth: true }
+                        DSSeparator { Layout.fillWidth: true }
 
                         // Module table
                         ListModel {
@@ -344,13 +344,13 @@ Window {
                             ListElement { name: "vault_ui"; status: "unloaded"; version: "0.3.1"; cpu: "—"; mem: "—" }
                         }
 
-                        LDSTable {
+                        DSTable {
                             columns: [
-                                { title: "MODULE", width: 180, role: "name", color: LDSTheme.yellow, bold: true },
-                                { title: "STATUS", width: 100, role: "status", color: LDSTheme.cyan },
-                                { title: "VERSION", width: 100, role: "version", color: LDSTheme.dimFg },
-                                { title: "CPU", width: 80, role: "cpu", color: LDSTheme.blue },
-                                { title: "MEMORY", width: 100, role: "mem", color: LDSTheme.blue }
+                                { title: "MODULE", width: 180, role: "name", color: DSTheme.yellow, bold: true },
+                                { title: "STATUS", width: 100, role: "status", color: DSTheme.cyan },
+                                { title: "VERSION", width: 100, role: "version", color: DSTheme.dimFg },
+                                { title: "CPU", width: 80, role: "cpu", color: DSTheme.blue },
+                                { title: "MEMORY", width: 100, role: "mem", color: DSTheme.blue }
                             ]
                             model: modTableModel
                             Layout.fillWidth: true
@@ -361,40 +361,40 @@ Window {
 
                 // ── 3: Settings View ──────────────────────────────
                 Rectangle {
-                    color: LDSTheme.bg
+                    color: DSTheme.bg
 
                     ColumnLayout {
                         anchors.fill: parent
-                        anchors.margins: LDSTheme.spacingXl
-                        spacing: LDSTheme.spacingMd
+                        anchors.margins: DSTheme.spacingXl
+                        spacing: DSTheme.spacingMd
 
-                        LDSSectionTitle { text: "Settings" }
-                        Text { text: "Configure Logos Basecamp"; color: LDSTheme.dimFg; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
+                        DSSectionTitle { text: "Settings" }
+                        Text { text: "Configure Logos Basecamp"; color: DSTheme.dimFg; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
 
-                        LDSSeparator { Layout.fillWidth: true }
+                        DSSeparator { Layout.fillWidth: true }
 
                         // Theme section
-                        Text { text: "\u251C\u2500 Appearance \u2500"; color: LDSTheme.border; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
+                        Text { text: "\u251C\u2500 Appearance \u2500"; color: DSTheme.border; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
 
                         RowLayout {
-                            spacing: LDSTheme.spacingMd
-                            Text { text: "Theme:"; color: LDSTheme.dimFg; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault; Layout.minimumWidth: 100 }
-                            LDSThemePicker { Layout.fillWidth: true }
+                            spacing: DSTheme.spacingMd
+                            Text { text: "Theme:"; color: DSTheme.dimFg; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault; Layout.minimumWidth: 100 }
+                            DSThemePicker { Layout.fillWidth: true }
                         }
 
-                        LDSSeparator { Layout.fillWidth: true }
+                        DSSeparator { Layout.fillWidth: true }
 
-                        Text { text: "\u251C\u2500 Network \u2500"; color: LDSTheme.border; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
+                        Text { text: "\u251C\u2500 Network \u2500"; color: DSTheme.border; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
 
-                        LDSKeyValueRow { label: "Logos Messaging"; value: "waku.logos.co:8545"; Layout.fillWidth: true }
-                        LDSKeyValueRow { label: "Logos Blockchain"; value: "nomos-testnet.logos.co"; Layout.fillWidth: true }
-                        LDSKeyValueRow { label: "Logos Storage"; value: "codex.logos.co:8080"; Layout.fillWidth: true }
+                        DSKeyValueRow { label: "Logos Messaging"; value: "waku.logos.co:8545"; Layout.fillWidth: true }
+                        DSKeyValueRow { label: "Logos Blockchain"; value: "nomos-testnet.logos.co"; Layout.fillWidth: true }
+                        DSKeyValueRow { label: "Logos Storage"; value: "codex.logos.co:8080"; Layout.fillWidth: true }
 
-                        LDSSeparator { Layout.fillWidth: true }
+                        DSSeparator { Layout.fillWidth: true }
 
-                        Text { text: "\u251C\u2500 Plugin Directory \u2500"; color: LDSTheme.border; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
+                        Text { text: "\u251C\u2500 Plugin Directory \u2500"; color: DSTheme.border; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
 
-                        LDSKeyValueRow { label: "Path"; value: "~/Library/Application Support/Logos/plugins/"; copyable: false; Layout.fillWidth: true }
+                        DSKeyValueRow { label: "Path"; value: "~/Library/Application Support/Logos/plugins/"; copyable: false; Layout.fillWidth: true }
 
                         Item { Layout.fillHeight: true }
                     }
@@ -402,31 +402,31 @@ Window {
             }
 
             // Bottom status bar
-            Rectangle { Layout.fillWidth: true; height: 1; color: LDSTheme.border }
+            Rectangle { Layout.fillWidth: true; height: 1; color: DSTheme.border }
 
             Rectangle {
                 Layout.fillWidth: true
                 height: 20
-                color: LDSTheme.statusBg
+                color: DSTheme.statusBg
 
                 RowLayout {
                     anchors.fill: parent
-                    anchors.leftMargin: LDSTheme.spacingMd
-                    anchors.rightMargin: LDSTheme.spacingMd
+                    anchors.leftMargin: DSTheme.spacingMd
+                    anchors.rightMargin: DSTheme.spacingMd
 
                     Text {
                         text: "[" + ["apps","dashboard","modules","settings"][win.currentView] + "]"
-                        color: LDSTheme.fg
-                        font.family: LDSTheme.fontFamily
-                        font.pixelSize: LDSTheme.fontSizeMedium
+                        color: DSTheme.fg
+                        font.family: DSTheme.fontFamily
+                        font.pixelSize: DSTheme.fontSizeMedium
                         font.bold: true
                     }
-                    Text { text: " │ "; color: LDSTheme.border; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeMedium }
-                    Text { text: "Logos Basecamp"; color: LDSTheme.blue; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeMedium }
+                    Text { text: " │ "; color: DSTheme.border; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeMedium }
+                    Text { text: "Logos Basecamp"; color: DSTheme.blue; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeMedium }
 
                     Item { Layout.fillWidth: true }
 
-                    Text { text: "2 modules │ msg:live │ chain:testnet"; color: LDSTheme.dimFg; font.family: LDSTheme.fontFamily; font.pixelSize: LDSTheme.fontSizeDefault }
+                    Text { text: "2 modules │ msg:live │ chain:testnet"; color: DSTheme.dimFg; font.family: DSTheme.fontFamily; font.pixelSize: DSTheme.fontSizeDefault }
                 }
             }
         }

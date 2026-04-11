@@ -9,27 +9,27 @@ Rectangle {
     property bool   enabled: true
     signal clicked()
 
-    implicitWidth:  label.implicitWidth + LDSTheme.spacingXl + 4
-    implicitHeight: LDSTheme.buttonHeight
+    implicitWidth:  label.implicitWidth + DSTheme.spacingXl + 4
+    implicitHeight: DSTheme.buttonHeight
     radius: 0
     opacity: root.enabled ? 1.0 : 0.4
 
     color: {
         if (!root.enabled)       return "transparent"
-        if (mouse.pressed)       return LDSTheme.activeBg
-        if (mouse.containsMouse) return LDSTheme.statusBg
+        if (mouse.pressed)       return DSTheme.activeBg
+        if (mouse.containsMouse) return DSTheme.statusBg
         return "transparent"
     }
-    border.color: primary ? LDSTheme.blue : danger ? LDSTheme.red : LDSTheme.border
+    border.color: primary ? DSTheme.blue : danger ? DSTheme.red : DSTheme.border
     border.width: 1
 
     Text {
         id: label
         anchors.centerIn: parent
         text: "[" + root.text + "]"
-        color: root.primary ? LDSTheme.blue : root.danger ? LDSTheme.red : LDSTheme.fg
-        font.family: LDSTheme.fontFamily
-        font.pixelSize: LDSTheme.fontSizeMedium
+        color: root.primary ? DSTheme.blue : root.danger ? DSTheme.red : DSTheme.fg
+        font.family: DSTheme.fontFamily
+        font.pixelSize: DSTheme.fontSizeMedium
     }
 
     MouseArea {

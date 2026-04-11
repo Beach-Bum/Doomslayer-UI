@@ -6,9 +6,9 @@ Rectangle {
     property int    currentIndex: 0
     signal tabClicked(int index)
 
-    implicitHeight: LDSTheme.buttonHeight
+    implicitHeight: DSTheme.buttonHeight
     color: "transparent"
-    border.color: LDSTheme.border
+    border.color: DSTheme.border
     border.width: 1
     radius: 0
 
@@ -21,14 +21,14 @@ Rectangle {
             delegate: Rectangle {
                 width: root.width / root.model.length
                 height: parent.height
-                color: root.currentIndex === index ? LDSTheme.activeBg : "transparent"
+                color: root.currentIndex === index ? DSTheme.activeBg : "transparent"
 
                 Text {
                     anchors.centerIn: parent
                     text: modelData
-                    font.family: LDSTheme.fontFamily
-                    font.pixelSize: LDSTheme.fontSizeDefault
-                    color: root.currentIndex === index ? LDSTheme.yellow : LDSTheme.dimFg
+                    font.family: DSTheme.fontFamily
+                    font.pixelSize: DSTheme.fontSizeDefault
+                    color: root.currentIndex === index ? DSTheme.yellow : DSTheme.dimFg
                 }
 
                 MouseArea {
