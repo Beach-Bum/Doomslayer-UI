@@ -43,6 +43,17 @@ qml preview/BasecampPreview.qml
 
 ## Themes
 
+7 terminal color themes. Switch at runtime with `DSTheme.setTheme("name")`.
+
+| | | |
+|:---:|:---:|:---:|
+| ![default](screenshots/default.png) | ![solarized](screenshots/solarized.png) | ![nord](screenshots/nord.png) |
+| **default** | **solarized** | **nord** |
+| ![dracula](screenshots/dracula.png) | ![monokai](screenshots/monokai.png) | ![ayu-dark](screenshots/ayu-dark.png) |
+| **dracula** | **monokai** | **ayu-dark** |
+| ![ayu-light](screenshots/ayu-light.png) | | |
+| **ayu-light** | | |
+
 | Theme | Background | Style |
 |-------|-----------|-------|
 | **default** | `#1b1d1e` | WeeChat classic dark |

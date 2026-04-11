@@ -35,6 +35,15 @@ Window {
                 anchors.margins: DSTheme.spacingMd
                 spacing: DSTheme.spacingSm
 
+                Image {
+                    source: "../src/doomguy.png"
+                    Layout.preferredWidth: 36
+                    Layout.preferredHeight: 36
+                    Layout.alignment: Qt.AlignHCenter
+                    fillMode: Image.PreserveAspectFit
+                    smooth: false
+                }
+
                 Text {
                     text: "Doomslayer UI"
                     color: DSTheme.yellow
