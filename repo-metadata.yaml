@@ -1,0 +1,66 @@
+schema_version: 1
+
+id: "doomslayer-ui"
+name: "Doomslayer UI"
+current_repo: "Beach-Bum/Doomslayer-UI"
+canonical_repo: "Beach-Bum/doomslayer-ui"
+canonical_site_url: ""
+
+status: "active"
+type: "design-system"
+visibility: "public"
+public_posture: "public-system-artifact"
+migration_stage: "docs-only"
+risk: "medium"
+
+summary: "A terminal-aesthetic QML design system with React/Vite documentation deployed to GitHub Pages."
+
+thesis_relation:
+  - design-systems
+  - component-systems
+  - interface-systems
+  - creative-engineering
+
+stack:
+  languages:
+    - QML
+    - TypeScript
+  frameworks:
+    - Qt6
+    - React
+    - Vite
+  package_managers:
+    - npm
+    - CMake
+  deployment:
+    - GitHub Pages
+    - GitHub Actions
+  design_systems:
+    - Doomslayer UI
+
+links:
+  github: "https://github.com/Beach-Bum/Doomslayer-UI"
+  site: "https://beach-bum.github.io/Doomslayer-UI/"
+  demo: "https://beach-bum.github.io/Doomslayer-UI/"
+  docs: "https://beach-bum.github.io/Doomslayer-UI/"
+  citation: ""
+
+related_repositories:
+  - "Beach-Bum/Doomslayer-Basecamp"
+  - "Beach-Bum/nk-system"
+
+checks:
+  install: "cd docs && npm ci"
+  lint: "cd docs && npm run lint"
+  typecheck: "cd docs && npm run build"
+  test: ""
+  build: "cd docs && npm run build"
+
+publication:
+  license: "MIT stated in README; LICENSE file not yet present"
+  citation_required: false
+  contains_private_assets: "unknown"
+  contains_credentials_or_secrets: "unknown"
+  safe_to_make_public: "already-public"
+
+notes: "Public QML design-system repo with React/Vite docs deployed to GitHub Pages. Future rename is medium risk because GitHub Pages URL and Vite base path use the current repo name. Contains Logos/Basecamp references and doomguy.png asset; review attribution, licensing, and IP before broader public polishing."
